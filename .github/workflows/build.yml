@@ -1,0 +1,25 @@
+name: Build
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install pyinstaller -r requirements.txt
+      - run: pyinstaller --onefile --name myprogram-${{ matrix.os }} main.py
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
