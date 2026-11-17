@@ -1,16 +1,3 @@
-"""
-Looks up non-research-grade plant observations in Australia on iNaturalist (one day) and saves
-those whose taxon is on the weed list, or which are rarely observed (under 100 records in
-Australia), to a CSV next to the program. Shows a small loading window while it runs.
-
-    python get_inat_au_plants_non_rg.py                    # observed today
-    python get_inat_au_plants_non_rg.py --date 2026-10-20
-    python get_inat_au_plants_non_rg.py --by created       # uploaded (not observed) on that date
-
-Needs: pip install requests
-Needs weed_list.txt (tab-separated, with a 'Scientific Name' column) next to the script.
-"""
-
 import argparse
 import csv
 import os
