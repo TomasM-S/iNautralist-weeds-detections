@@ -1,401 +1,409 @@
-Primary Common Name ▲	Scientific Name	Family
-Aaron's Beard Prickly-Pear 🔗	Opuntia leucotricha	Cactaceae
-African boxthorn 🔗	Lycium ferocissimum	Solanaceae
-African daisy 🔗	Senecio pterophorus	Asteraceae
-African feathergrass 🔗	Cenchrus caudatus	Poaceae
-African lovegrass 🔗	Eragrostis curvula	Poaceae
-African rue 🔗	Peganum harmala	Nitrariaceae
-African thistle 🔗	Berkheya rigida	Asteraceae
-Aleppo pine 🔗	Pinus halepensis	Pinaceae
-Alisma 🔗	Alisma lanceolatum	Alismataceae
-Alkali sida 🔗	Malvella leprosa	Malvaceae
-Alligator plant 🔗	Bryophyllum x houghtonii	Crassulaceae
-Alligator weed 🔗	Alternanthera philoxeroides	Amaranthaceae
-Anchored water hyacinth 🔗	Pontederia azurea	Pontederiaceae
-Annual/Lacy ragweed 🔗	Ambrosia artemisiifolia/tenuifolia	Asteraceae
-Apple of Sodom 🔗	Solanum linnaeanum	Solanaceae
-Artichoke thistle 🔗	Cynara cardunculus	Asteraceae
-Arum lily 🔗	Zantedeschia aethiopica	Araceae
-Asiatic sand sedge 🔗	Carex kobomugi	Cyperaceae
-Asparagus fern 🔗	Asparagus scandens	Asparagaceae
-Asparagus fern 🔗	Asparagus virgatus	Asparagaceae
-Asparagus ferns 🔗	Asparagus africanus/plumosus	Asparagaceae
-Athel pine 🔗	Tamarix aphylla	Tamaricaceae
-Austroeupatorium 🔗	Austroeupatorium inulifolium	Asteraceae
-Balloon vine 🔗	Cardiospermum grandiflorum	Sapindaceae
-Barbary fig 🔗	Opuntia ficus-indica	Cactaceae
-Barleria 🔗	Barleria prionitis	Acanthaceae
-Barley grass 🔗	Hordeum	Poaceae
-Bathurst burr 🔗	Xanthium spinosum	Asteraceae
-Bellyache bush 🔗	Jatropha gossypifolia	Euphorbiaceae
-Berry heath 🔗	Erica baccans	Ericaceae
-Besom heath 🔗	Erica scoparia	Ericaceae
-Bitter weed 🔗	Helenium amarum	Asteraceae
-Black knapweed 🔗	Centaurea x moncktonii	Asteraceae
-Black locust 🔗	Robinia pseudoacacia	Fabaceae
-Black willow 🔗	Salix nigra	Salicaceae
-Blackberry 🔗	Rubus fruticosus species aggregate	Rosaceae
-Bladder campion 🔗	Silene vulgaris	Caryophyllaceae
-Blue hound's tongue 🔗	Cynoglossum creticum	Boraginaceae
-Blue mustard 🔗	Chorispora tenella	Brassicaceae
-Blue periwinkle 🔗	Vinca major	Apocynaceae
-Blue Trumpet Vine 🔗	Thunbergia grandiflora	Acanthaceae
-Bluebell creepers 🔗	Billardiera fusiformis/heterophylla	Pittosporaceae
-Boneseed/Bitou bush 🔗	Osteospermum moniliferum	Asteraceae
-Box elder 🔗	Acer negundo	Sapindaceae
-Boxing glove cactus  🔗	Cylindropuntia fulgida var. mamillata	Cactaceae
-Branched Broomrape 🔗	Orobanche ramosa	Orobanchaceae
-Bridal creeper 🔗	Asparagus asparagoides	Asparagaceae
-Bridal veil creeper 🔗	Asparagus declinatus	Asparagaceae
-Brittle naiad 🔗	Najas minor	Hydrocharitaceae
-Broad-leaf pepper tree 🔗	Schinus terebinthifolia	Anacardiaceae
-Buchan weed 🔗	Hirschfeldia incana	Brassicaceae
-Buffel grass 🔗	Cenchrus ciliaris	Poaceae
-Bulbil watsonia 🔗	Watsonia meriana	Iridaceae
-Bunny ears 🔗	Opuntia microdasys	Cactaceae
-Burn Jelly Plant 🔗	Bulbine frutescens	Asphodelaceae
-Burr ragweed 🔗	Ambrosia confertiflora	Asteraceae
-Cabomba 🔗	Cabomba caroliniana	Cabombaceae
-Calotrope 🔗	Calotropis procera	Apocynaceae
-Caltrop 🔗	Tribulus terrestris	Zygophyllaceae
-Camphor laurel 🔗	Cinnamomum camphora	Lauraceae
-Candle bush 🔗	Senna alata	Fabaceae
-Candle cholla 🔗	Cylindropuntia kleiniae	Cactaceae
-Cape Heath 🔗	Erica glandulosa	Ericaceae
-Carrion flower  🔗	Orbea variegata	Apocynaceae
-Castor oil plant 🔗	Ricinus communis	Euphorbiaceae
-Cat's claw creeper 🔗	Dolichandra unguis-cati	Bignoniaceae
-Chilean needle grass 🔗	Nassella neesiana	Poaceae
-Chincherinchee 🔗	Ornithogalum thyrsoides	Asparagaceae
-Chinese apple 🔗	Ziziphus mauritiana	Rhamnaceae
-Chinese Celtis 🔗	Celtis sinensis	Cannabaceae
-Chinese knotweed 🔗	Persicaria chinensis	Polygonaceae
-Chinese rain tree 🔗	Koelreuteria elegans subsp. formosana	Sapindaceae
-Chinese violet 🔗	Asystasia gangetica subsp. micrantha	Acanthaceae
-Christ Thorn 🔗	Ziziphus spina-christi	Rhamnaceae
-Cleavers 🔗	Galium aparine	Rubiaceae
-Clockweed 🔗	Oenothera curtiflora	Onagraceae
-Coastal tea-tree 🔗	Leptospermum laevigatum	Myrtaceae
-Cockspur coraltree 🔗	Erythrina crista-galli	Fabaceae
-Coffee Senna 🔗	Senna occidentalis	Fabaceae
-Common barnyard grass 🔗	Echinochloa crus-galli	Poaceae
-Common heliotrope 🔗	Heliotropium europaeum	Boraginaceae
-Common horsetail 🔗	Equisetum arvense	Equisetaceae
-Common olive 🔗	Olea europaea	Oleaceae
-Common Sensitive Plant 🔗	Mimosa pudica	Fabaceae
-Common Teasel 🔗	Dipsacus fullonum	Caprifoliaceae
-Common thornapple 🔗	Datura stramonium	Solanaceae
-Coolatai/Thatch grass 🔗	Hyparrhenia hirta/rufa	Poaceae
-Cootamundra wattle 🔗	Acacia baileyana	Fabaceae
-Coral cactus 🔗	Austrocylindropuntia cylindrica	Cactaceae
-Coralberry 🔗	Symphoricarpos orbiculatus	Caprifoliaceae
-Corky passionfruit 🔗	Passiflora suberosa	Passifloraceae
-Cornish Heath 🔗	Erica vagans	Ericaceae
-Cotoneaster 🔗	Cotoneaster glaucophyllus	Rosaceae
-Cream-flowered Mexican poppy 🔗	Argemone ochroleuca	Papaveraceae
-Creeping buttercup 🔗	Ranunculus repens	Ranunculaceae
-Creeping cinderella weed 🔗	Calyptocarpus vialis	Asteraceae
-Creeping fog grass 🔗	Holcus mollis	Poaceae
-Creeping inch-plant 🔗	Callisia repens	Commelinaceae
-Creeping knapweed 🔗	Leuzea repens	Asteraceae
-Creeping lantana 🔗	Lantana montevidensis	Verbenaceae
-Creeping Pear 🔗	Opuntia humifusa	Cactaceae
-Creeping yellow cress 🔗	Rorippa sylvestris	Brassicaceae
-Crofton Weed 🔗	Ageratina adenophora	Asteraceae
-Cumbungi 🔗	Typha latifolia	Typhaceae
-Cutleaf Nightshade 🔗	Solanum triflorum	Solanaceae
-Day waterlily 🔗	Nymphaea caerulea	Nymphaeaceae
-Dense waterweed 🔗	Egeria densa	Hydrocharitaceae
-Desert ash 🔗	Fraxinus angustifolia	Oleaceae
-Devil's claw 🔗	Martynia annua	Martyniaceae
-Devil's fig 🔗	Solanum torvum	Solanaceae
-Devil's rope 🔗	Cylindropuntia imbricata	Cactaceae
-Distichlis 🔗	Distichlis spicata	Poaceae
-Dog rose 🔗	Rosa canina	Rosaceae
-Dolichos Pea 🔗	Dipogon lignosus	Fabaceae
-Downy Rose Myrtle 🔗	Rhodomyrtus tomentosa	Myrtaceae
-Drooping prickly pear 🔗	Opuntia monacantha	Cactaceae
-Dune onionweed 🔗	Trachyandra divaricata	Asphodelaceae
-Dutchman's Pipe 🔗	Aristolochia littoralis	Aristolochiaceae
-Easter cassia 🔗	Senna pendula	Fabaceae
-Elodea 🔗	Elodea canadensis	Hydrocharitaceae
-English ivy 🔗	Hedera helix	Araliaceae
-Erect prickly pear 🔗	Opuntia stricta	Cactaceae
-Eurasian water milfoil 🔗	Myriophyllum spicatum	Haloragaceae
-Eve’s pin cactus 🔗	Austrocylindropuntia subulata	Cactaceae
-Evergreen buckthorn 🔗	Rhamnus alaternus	Rhamnaceae
-False caper 🔗	Euphorbia terracina	Euphorbiaceae
-False Cleavers 🔗	Galium spurium	Rubiaceae
-False Yellowhead 🔗	Dittrichia viscosa	Asteraceae
-Feathertop 🔗	Cenchrus longisetus	Poaceae
-Feathertop Rhodes grass 🔗	Chloris virgata	Poaceae
-Fennel 🔗	Foeniculum vulgare	Apiaceae
-Fever tree 🔗	Vachellia xanthophloea	Mimosaceae
-Field bindweed 🔗	Convolvulus arvensis	Convolvulaceae
-Field garlic 🔗	Allium vineale	Amaryllidaceae
-Firethorns 🔗	Pyracantha species	Rosaceae
-Fireweed 🔗	Senecio madagascariensis	Asteraceae
-Flannel weed 🔗	Sida cordifolia	Malvaceae
-Flax-leaved horseweed 🔗	Erigeron bonariensis	Asteraceae
-Flaxleaf broom 🔗	Genista linifolia	Fabaceae
-Floating water chestnut 🔗	Trapa natans	Lythraceae
-Flote Grass/Floating sweet grass 🔗	Glyceria fluitans/notata	Poaceae
-Fountain grass 🔗	Cenchrus setaceus	Poaceae
-Foxglove 🔗	Digitalis purpurea	Plantaginaceae
-Franchet's cotoneaster 🔗	Cotoneaster franchetii	Rosaceae
-Frogbit 🔗	Limnobium laevigatum	Hydrocharitaceae
-Gamba grass 🔗	Andropogon gayanus	Poaceae
-Garden Montbretia 🔗	Crocosmia x crocosmiiflora	Iridaceae
-Gazania 🔗	Gazania	Asteraceae
-Giant arrowhead 🔗	Sagittaria montevidensis	Alismataceae
-Giant Hogweed 🔗	Heracleum mantegazzianum	Apiaceae
-Giant Paramatta/Rat's tail grasses 🔗	Sporobolus fertilis/pyramidalis	Poaceae
-Giant reed 🔗	Arundo donax	Poaceae
-Giant Sensitive Plant 🔗	Mimosa diplotricha	Fabaceae
-Giraffe Thorn 🔗	Vachellia erioloba	Fabaceae
-Globe chamomile 🔗	Oncosiphon pilulifer	Asteraceae
-Glory lily 🔗	Gloriosa superba	Colchicaceae
-Golden dodder 🔗	Cuscuta campestris	Convolvulaceae
-Golden Thistle 🔗	Scolymus hispanicus	Asteraceae
-Gorse 🔗	Ulex europaeus	Fabaceae
-Grader grass 🔗	Themeda quadrivalvis	Poaceae
-Grassy Arrowhead 🔗	Sagittaria graminea	Alismataceae
-Great mullein 🔗	Verbascum thapsus	Scrophulariaceae
-Green cestrum 🔗	Cestrum parqui	Solanaceae
-Grey sallow 🔗	Salix cinerea	Salicaceae
-Ground asparagus 🔗	Asparagus aethiopicus	Asparagaceae
-Groundsel bush 🔗	Baccharis halimifolia	Asteraceae
-Hairy Croton 🔗	Croton hirtus	Euphorbiaceae
-Hairy senna 🔗	Senna hirsuta	Fabaceae
-Hairy willow-herb 🔗	Epilobium hirsutum	Onagraceae
-Hawthorn 🔗	Crataegus monogyna	Rosaceae
-Heather 🔗	Calluna vulgaris	Ericaceae
-Hemlock 🔗	Conium maculatum	Apiaceae
-Himalayan honeysuckle 🔗	Leycesteria formosa	Caprifoliaceae
-Hoary cress 🔗	Lepidium draba	Brassicaceae
-Holly 🔗	Ilex aquifolium	Aquifoliaceae
-Holly-leaved senecio 🔗	Senecio glastifolius	Asteraceae
-Honey locust 🔗	Gleditsia triacanthos	Fabaceae
-Honey mesquite 🔗	Prosopis glandulosa	Fabaceae
-Horehound 🔗	Marrubium vulgare	Lamiaceae
-Horseweed 🔗	Erigeron canadensis	Asteraceae
-Hudson pear 🔗	Cylindropuntia tunicata	Cactaceae
-Hydrocotyl 🔗	Hydrocotyle ranunculoides	Araliaceae
-Hymenachne 🔗	Hymenachne amplexicaulis and hybrids	Poaceae
-Hyptis 🔗	Mesosphaerum suaveolens	Lamiaceae
-Illyrian thistle 🔗	Onopordum illyricum	Asteraceae
-Japanese honeysuckle 🔗	Lonicera japonica	Caprifoliaceae
-Japanese knotweed 🔗	Fallopia japonica	Polygonaceae
-Japanese sunflower 🔗	Tithonia diversifolia	Asteraceae
-Johnson grass 🔗	Sorghum halepense	Poaceae
-Jumping cholla 🔗	Cylindropuntia prolifera	Cactaceae
-Kalanchoe 🔗	Bryophyllum pinnatum	Crassulaceae
-Karamu 🔗	Coprosma robusta	Rubiaceae
-Karroo thorn 🔗	Vachellia karroo	Mimosaceae
-Kei apple  🔗	Dovyalis afra	Flacourtiaceae
-Khaki weed 🔗	Alternanthera pungens	Amaranthaceae
-Khasia berry 🔗	Cotoneaster simonsii	Rosaceae
-Kidney-leaf mud plantain 🔗	Heteranthera reniformis	Pontederiaceae
-Kochia 🔗	Bassia scoparia	Amaranthaceae
-Kosters curse 🔗	Miconia crenata	Melastomataceae
-Kudzu 🔗	Pueraria lobata	Fabaceae
-Lagarosiphon 🔗	Lagarosiphon major	Hydrocharitaceae
-Lance-leaved rattlepod 🔗	Crotalaria lanceolata	Fabaceae
-Lantana 🔗	Lantana camara	Verbenaceae
-Large Mealie Witchweed 🔗	Striga elegans	Orobanchaceae
-Laurel clockvine 🔗	Thunbergia laurifolia	Acanthaceae
-Leaf cactus 🔗	Pereskia aculeata	Cactaceae
-Lesser broomrape 🔗	Orobanche minor	Orobanchaceae
-Leucaena 🔗	Leucaena leucocephala	Mimosaceae
-Lincoln weed 🔗	Diplotaxis tenuifolia	Brassicaceae
-Lion's tail 🔗	Leonotis nepetifolia	Lamiaceae
-Long-leaved willow primrose 🔗	Ludwigia longifolia	Onagraceae
-Long-spine thornapple 🔗	Datura ferox	Solanaceae
-Ludwigia 🔗	Ludwigia peruviana	Onagraceae
-Madeira vine 🔗	Anredera cordifolia	Basellaceae
-Manchurian Wild Rice 🔗	Zizania latifolia	Poaceae
-Marsh horsetail 🔗	Equisetum palustre	Equisetaceae
-Mesquite 🔗	Prosopis juliflora	Fabaceae
-Mesquites 🔗	Prosopis pallida	Fabaceae
-Mexican bean tree 🔗	Cecropia peltata	Urticaceae
-Mexican feather grass 🔗	Nassella tenuissima	Poaceae
-Miconia 🔗	Miconia calvescens	Melastomataceae
-Mignonettes 🔗	Reseda	Resedaceae
-Mikania vine 🔗	Mikania micrantha	Asteraceae
-Mimosa 🔗	Mimosa pigra	Mimosaceae
-Mimosa bush 🔗	Vachellia farnesiana	Fabaceae
-Mirror bush 🔗	Coprosma repens	Rubiaceae
-Mistflower 🔗	Ageratina riparia	Asteraceae
-Monkey's comb 🔗	Pithecoctenium crucigerum	Bignoniaceae
-Montpellier broom 🔗	Genista monspessulana	Fabaceae
-Moonlight cactus 🔗	Harrisia pomanensis	Cactaceae
-Morning glory - purple 🔗	Ipomoea indica	Convolvulaceae
-Mossman River Grass 🔗	Cenchrus echinatus	Poaceae
-Mother-of-millions 🔗	Bryophyllum delagoense	Crassulaceae
-Mouse-ear hawkweed 🔗	Pilosella officinarum	Asteraceae
-Muskweed 🔗	Myagrum perfoliatum	Brassicaceae
-Mysore thorn 🔗	Biancaea decapetala	Caesalpiniaceae
-Narrow-leaf cotton bush 🔗	Gomphocarpus fruticosus	Apocynaceae
-Neem tree 🔗	Azadirachta indica	Meliaceae
-Nettle Tree 🔗	Celtis australis	Cannabaceae
-Nightstock 🔗	Matthiola longipetala	Brassicaceae
-Nodding broomrape 🔗	Orobanche cernua	Orobanchaceae
-Nodding thistle 🔗	Carduus nutans subsp. nutans	Asteraceae
-Noogoora burr 🔗	Xanthium occidentale	Asteraceae
-Nutgrass 🔗	Cyperus rotundus	Cyperaceae
-Ochna 🔗	Ochna serrulata	Ochnaceae
-Old man's beard 🔗	Clematis vitalba	Ranunculaceae
-One-leaf cape tulip 🔗	Moraea flaccida	Iridaceae
-Onion weed 🔗	Asphodelus fistulosus	Asphodelaceae
-Orange hawkweed 🔗	Pilosella aurantiaca	Asteraceae
-Ornamental rubber vine 🔗	Cryptostegia madagascariensis	Apocynaceae
-Oxeye daisy 🔗	Leucanthemum vulgare	Asteraceae
-Paddy's lucerne 🔗	Sida rhombifolia	Malvaceae
-Pampas grass 🔗	Cortaderia	Poaceae
-Pampas Lily of the Valley 🔗	Salpichroa origanifolia	Solanaceae
-Paper mulberry 🔗	Broussonetia papyrifera	Moraceae
-Parkinsonia 🔗	Parkinsonia aculeata	Caesalpiniaceae
-Parrot's feather 🔗	Myriophyllum aquaticum	Haloragaceae
-Parthenium weed 🔗	Parthenium hysterophorus	Asteraceae
-Paterson's curse 🔗	Echium plantagineum	Boraginaceae
-Pencil Cactus 🔗	Cylindropuntia leptocaulis	Cactaceae
-Perennial ground cherry 🔗	Physalis longifolia	Solanaceae
-Perennial ragweed 🔗	Ambrosia psilostachya	Asteraceae
-Perennial Sow-thistle 🔗	Sonchus arvensis	Asteraceae
-Perennial thistle 🔗	Cirsium arvense	Asteraceae
-Physic Nut 🔗	Jatropha curcas	Euphorbiaceae
-Plains prickly pear 🔗	Opuntia polyacantha	Cactaceae
-Poison buttercup 🔗	Ranunculus sceleratus	Ranunculaceae
-Poison ivy 🔗	Toxicodendron radicans	Anacardiaceae
-Pokeweed 🔗	Phytolacca americana	Phytolaccaceae
-Polygala 🔗	Polygala myrtifolia	Polygalaceae
-Pond apple 🔗	Annona glabra	Annonaceae
-Prairie ground cherry 🔗	Physalis hederifolia	Solanaceae
-Praxelis 🔗	Praxelis clematidea	Asteraceae
-Prickly acacia 🔗	Vachellia nilotica	Mimosaceae
-Privet - broad-leaf 🔗	Ligustrum lucidum	Oleaceae
-Privet - narrow-leaf 🔗	Ligustrum sinense	Oleaceae
-Puberula cactus 🔗	Opuntia puberula	Cactaceae
-Puncture Vine 🔗	Tribulus cistoides	Zygophyllaceae
-Purple Flower Devil's Claw 🔗	Proboscidea louisianica	Martyniaceae
-Radiata Pine 🔗	Pinus radiata	Pinaceae
-Ragwort 🔗	Senecio jacobaea	Asteraceae
-Recurved thornapple 🔗	Datura innoxia	Solanaceae
-Red sesbania 🔗	Sesbania punicea	Fabaceae
-Red witchweed 🔗	Striga asiatica	Orobanchaceae
-Red-flowered prickly pear 🔗	Opuntia elatior	Cactaceae
-Rhus tree 🔗	Toxicodendron succedaneum	Anacardiaceae
-Riverina pear 🔗	Opuntia bonariensis/elata	Cactaceae
-Round-Leaf Mallow 🔗	Malva neglecta	Malvaceae
-Rowan 🔗	Sorbus aucuparia	Rosaceae
-Rubber vine 🔗	Cryptostegia grandiflora	Apocynaceae
-Saffron thistle 🔗	Carthamus lanatus	Asteraceae
-Sagittaria 🔗	Sagittaria platyphylla	Alismataceae
-Salt cedar 🔗	Tamarix ramosissima	Tamaricaceae
-Salvinia 🔗	Salvinia molesta	Salviniaceae
-Scotch broom 🔗	Cytisus scoparius	Fabaceae
-Scotch Heath 🔗	Erica cinerea	Ericaceae
-Scotch thistle 🔗	Onopordum acanthium	Asteraceae
-Scouring rush horsetail 🔗	Equisetum hyemale	Equisetaceae
-Screwbean Mesquite 🔗	Prosopis pubescens	Fabaceae
-Senegal tea plant 🔗	Gymnocoronis spilanthoides	Asteraceae
-Serrated tussock 🔗	Nassella trichotoma	Poaceae
-Siam weed 🔗	Chromolaena odorata	Asteraceae
-Sicklepod 🔗	Senna obtusifolia	Fabaceae
-Sicklethorn 🔗	Asparagus falcatus	Asparagaceae
-Sida 🔗	Sida acuta	Malvaceae
-Silver-leaved cotoneaster 🔗	Cotoneaster pannosus	Rosaceae
-Silverleaf nightshade 🔗	Solanum elaeagnifolium	Solanaceae
-Singapore daisy 🔗	Sphagneticola trilobata	Asteraceae
-Skeleton weed 🔗	Chondrilla juncea	Asteraceae
-Skunk vine 🔗	Paederia foetida	Rubiaceae
-Slender thistles 🔗	Carduus pycnocephalus/tenuiflorus	Asteraceae
-Small Pink Witchweed 🔗	Striga bilabiata	Orobanchaceae
-Small Scabious 🔗	Scabiosa columbaria	Caprifoliaceae
-Small-flowered tamarisk 🔗	Tamarix parviflora	Tamaricaceae
-Smooth Mesquite 🔗	Prosopis laevigata	Fabaceae
-Snake cactus 🔗	Harrisia martinii	Cactaceae
-Snakeweed 🔗	Stachytarpheta jamaicensis	Verbenaceae
-Snakeweed 🔗	Stachytarpheta cayennensis	Verbenaceae
-Sorrel 🔗	Rumex acetosa	Polygonaceae
-Soursob 🔗	Oxalis pes-caprae	Oxalidaceae
-Spanish broom 🔗	Spartium junceum	Fabaceae
-Spanish heath 🔗	Erica lusitanica	Ericaceae
-Spear thistle 🔗	Cirsium vulgare	Asteraceae
-Spiked pepper 🔗	Piper aduncum	Piperaceae
-Spiny amaranth 🔗	Amaranthus spinosus	Amaranthaceae
-Spiny Broom 🔗	Calicotome spinosa	Fabaceae
-Spiny Burr Grass 🔗	Cenchrus spinifex	Poaceae
-Spiny burrgrass 🔗	Cenchrus longispinus	Poaceae
-Spiny emex 🔗	Rumex hypogaeus	Polygonaceae
-Spiny Emex 🔗	Rumex hypogaeus	Polygonaceae
-Spiny rush 🔗	Juncus acutus	Juncaceae
-Spongeplant 🔗	Limnobium spongia	Hydrocharitaceae
-Spotted knapweed 🔗	Centaurea stoebe subsp. micranthos	Asteraceae
-St Peter's Wort 🔗	Hypericum tetrapterum	Hypericaceae
-St. John's wort 🔗	Hypericum perforatum	Clusiaceae
-Star Burr 🔗	Acanthospermum hispidum	Asteraceae
-Star thistle 🔗	Centaurea calcitrapa	Asteraceae
-Stemless thistle 🔗	Onopordum acaulon	Asteraceae
-Sticky Nightshade 🔗	Solanum sisymbriifolium	Solanaceae
-Stinking passionfruit 🔗	Passiflora foetida	Passifloraceae
-Stinkwort 🔗	Dittrichia graveolens	Asteraceae
-Strawberry Blite 🔗	Chenopodium capitatum	Chenopodiaceae
-Sulphur Cactus 🔗	Opuntia sulphurea	Cactaceae
-Swamp oak 🔗	Casuarina glauca	Casuarinaceae
-Sweet briar 🔗	Rosa rubiginosa	Rosaceae
-Sweet pittosporum 🔗	Pittosporum undulatum	Pittosporaceae
-Sword Sedge 🔗	Juncus ensifolius	Juncaceae
-Taurian thistle 🔗	Onopordum tauricum	Asteraceae
-Texas needle grass 🔗	Nassella leucotricha	Poaceae
-Texas prickly pear 🔗	Opuntia engelmannii	Cactaceae
-Thickhead 🔗	Crassocephalum crepidioides	Asteraceae
-Three cornered garlic 🔗	Allium triquetrum	Amaryllidaceae
-Three-horned bedstraw 🔗	Galium tricornutum	Rubiaceae
-Tiger lily 🔗	Lilium formosanum	Liliaceae
-Tiger Pear 🔗	Opuntia aurantiaca	Cactaceae
-Tobacco bush 🔗	Solanum mauritianum	Solanaceae
-Tobacco weed 🔗	Elephantopus mollis	Asteraceae
-Tobacco Witchweed 🔗	Striga gesnerioides	Orobanchaceae
-Tree heath 🔗	Erica arborea	Ericaceae
-Tree-of-heaven 🔗	Ailanthus altissima	Simaroubaceae
-Tropical horseweed 🔗	Erigeron sumatrensis	Asteraceae
-Tropical soda apple 🔗	Solanum viarum	Solanaceae
-Tumbleweed 🔗	Amaranthus albus	Amaranthaceae
-Tutsan 🔗	Hypericum androsaemum	Hypericaceae
-Two-leaf cape tulip 🔗	Moraea miniata	Iridaceae
-Variegated thistle 🔗	Silybum marianum	Asteraceae
-Velvet Mesquite 🔗	Prosopis velutina	Fabaceae
-Velvet tree pear 🔗	Opuntia tomentosa	Cactaceae
-Viper's bugloss 🔗	Echium vulgare	Boraginaceae
-Water dropwort 🔗	Oenanthe pimpinelloides	Apiaceae
-Water hyacinth 🔗	Pontederia crassipes	Pontederiaceae
-Water lettuce 🔗	Pistia stratiotes	Araceae
-Water mimosas 🔗	Neptunia oleracea/plena	Mimosaceae
-Water Poppy 🔗	Hydrocleys nymphoides	Alismataceae
-Water soldier 🔗	Stratiotes aloides	Hydrocharitaceae
-Weeping willow 🔗	Salix babylonica	Salicaceae
-West African tulip tree 🔗	Spathodea campanulata	Bignoniaceae
-Wheel cactus 🔗	Opuntia robusta	Cactaceae
-White Ball Acacia 🔗	Acaciella angustissima	Fabaceae
-White blackberry 🔗	Rubus niveus	Rosaceae
-White brooms 🔗	Retama monosperma/raetam	Fabaceae
-White poplar 🔗	Populus alba	Salicaceae
-White Spanish broom 🔗	Cytisus multiflorus	Fabaceae
-White-edged nightshade 🔗	Solanum marginatum	Solanaceae
-White-spined Prickly Pear 🔗	Opuntia streptacantha	Cactaceae
-Whitetip Nightshade 🔗	Solanum chenopodioides	Solanaceae
-Willow rhus 🔗	Searsia lancea	Anacardiaceae
-Windmill grass 🔗	Chloris truncata	Poaceae
-Wine Cups 🔗	Geissorhiza aspera	Iridaceae
-Wire Grass 🔗	Ventenata dubia	Poaceae
-Wire weed 🔗	Polygonum aviculare	Polygonaceae
-Wood Dock 🔗	Rumex sanguineus	Polygonaceae
-Woolly Rattlepod 🔗	Crotalaria incana	Fabaceae
-Yellow bells 🔗	Tecoma stans	Bignoniaceae
-Yellow burrhead 🔗	Limnocharis flava	Limnocharitaceae
-Yellow burrweed 🔗	Amsinckia calycina	Boraginaceae
-Yellow nutgrass 🔗	Cyperus esculentus	Cyperaceae
-Yellow oleander 🔗	Cascabela thevetia	Apocynaceae
-Yellow Soldier 🔗	Lachenalia reflexa	Asparagaceae
-Yellow-flowered Mexican poppy 🔗	Argemone mexicana	Papaveraceae
+Opuntia leucotricha
+Lycium ferocissimum
+Senecio pterophorus
+Cenchrus caudatus
+Eragrostis curvula
+Peganum harmala
+Berkheya rigida
+Pinus halepensis
+Alisma lanceolatum
+Malvella leprosa
+Bryophyllum x houghtonii
+Alternanthera philoxeroides
+Pontederia azurea
+Ambrosia artemisiifolia
+Ambrosia tenuifolia
+Solanum linnaeanum
+Cynara cardunculus
+Zantedeschia aethiopica
+Carex kobomugi
+Asparagus scandens
+Asparagus virgatus
+Asparagus africanus
+Asparagus plumosus
+Tamarix aphylla
+Austroeupatorium inulifolium
+Cardiospermum grandiflorum
+Opuntia ficus-indica
+Barleria prionitis
+Hordeum
+Xanthium spinosum
+Jatropha gossypifolia
+Erica baccans
+Erica scoparia
+Helenium amarum
+Centaurea x moncktonii
+Robinia pseudoacacia
+Salix nigra
+Rubus fruticosus
+Silene vulgaris
+Cynoglossum creticum
+Chorispora tenella
+Vinca major
+Thunbergia grandiflora
+Billardiera fusiformis
+Billardiera heterophylla
+Osteospermum moniliferum
+Acer negundo
+Cylindropuntia fulgida
+Orobanche ramosa
+Asparagus asparagoides
+Asparagus declinatus
+Najas minor
+Schinus terebinthifolia
+Hirschfeldia incana
+Cenchrus ciliaris
+Watsonia meriana
+Opuntia microdasys
+Bulbine frutescens
+Ambrosia confertiflora
+Cabomba caroliniana
+Calotropis procera
+Tribulus terrestris
+Cinnamomum camphora
+Senna alata
+Cylindropuntia kleiniae
+Erica glandulosa
+Orbea variegata
+Ricinus communis
+Dolichandra unguis-cati
+Nassella neesiana
+Ornithogalum thyrsoides
+Ziziphus mauritiana
+Celtis sinensis
+Persicaria chinensis
+Koelreuteria elegans
+Asystasia gangetica
+Ziziphus spina-christi
+Galium aparine
+Oenothera curtiflora
+Leptospermum laevigatum
+Erythrina crista-galli
+Senna occidentalis
+Echinochloa crus-galli
+Heliotropium europaeum
+Equisetum arvense
+Olea europaea
+Mimosa pudica
+Dipsacus fullonum
+Datura stramonium
+Hyparrhenia hirta
+Hyparrhenia rufa
+Acacia baileyana
+Austrocylindropuntia cylindrica
+Symphoricarpos orbiculatus
+Passiflora suberosa
+Erica vagans
+Cotoneaster glaucophyllus
+Argemone ochroleuca
+Ranunculus repens
+Calyptocarpus vialis
+Holcus mollis
+Callisia repens
+Leuzea repens
+Lantana montevidensis
+Opuntia humifusa
+Rorippa sylvestris
+Ageratina adenophora
+Typha latifolia
+Solanum triflorum
+Nymphaea caerulea
+Egeria densa
+Fraxinus angustifolia
+Martynia annua
+Solanum torvum
+Cylindropuntia imbricata
+Distichlis spicata
+Rosa canina
+Dipogon lignosus
+Rhodomyrtus tomentosa
+Opuntia monacantha
+Trachyandra divaricata
+Aristolochia littoralis
+Senna pendula
+Elodea canadensis
+Hedera helix
+Opuntia stricta
+Myriophyllum spicatum
+Austrocylindropuntia subulata
+Rhamnus alaternus
+Euphorbia terracina
+Galium spurium
+Dittrichia viscosa
+Cenchrus longisetus
+Chloris virgata
+Foeniculum vulgare
+Vachellia xanthophloea
+Convolvulus arvensis
+Allium vineale
+Pyracantha
+Senecio madagascariensis
+Sida cordifolia
+Erigeron bonariensis
+Genista linifolia
+Trapa natans
+Glyceria fluitans
+Glyceria notata
+Cenchrus setaceus
+Digitalis purpurea
+Cotoneaster franchetii
+Limnobium laevigatum
+Andropogon gayanus
+Crocosmia x crocosmiiflora
+Gazania
+Sagittaria montevidensis
+Heracleum mantegazzianum
+Sporobolus fertilis
+Sporobolus pyramidalis
+Arundo donax
+Mimosa diplotricha
+Vachellia erioloba
+Oncosiphon pilulifer
+Gloriosa superba
+Cuscuta campestris
+Scolymus hispanicus
+Ulex europaeus
+Themeda quadrivalvis
+Sagittaria graminea
+Verbascum thapsus
+Cestrum parqui
+Salix cinerea
+Asparagus aethiopicus
+Baccharis halimifolia
+Croton hirtus
+Senna hirsuta
+Epilobium hirsutum
+Crataegus monogyna
+Calluna vulgaris
+Conium maculatum
+Leycesteria formosa
+Lepidium draba
+Ilex aquifolium
+Senecio glastifolius
+Gleditsia triacanthos
+Prosopis glandulosa
+Marrubium vulgare
+Erigeron canadensis
+Cylindropuntia tunicata
+Hydrocotyle ranunculoides
+Hymenachne amplexicaulis
+Mesosphaerum suaveolens
+Onopordum illyricum
+Lonicera japonica
+Fallopia japonica
+Tithonia diversifolia
+Sorghum halepense
+Cylindropuntia prolifera
+Bryophyllum pinnatum
+Coprosma robusta
+Vachellia karroo
+Dovyalis afra
+Alternanthera pungens
+Cotoneaster simonsii
+Heteranthera reniformis
+Bassia scoparia
+Miconia crenata
+Pueraria lobata
+Lagarosiphon major
+Crotalaria lanceolata
+Lantana camara
+Striga elegans
+Thunbergia laurifolia
+Pereskia aculeata
+Orobanche minor
+Leucaena leucocephala
+Diplotaxis tenuifolia
+Leonotis nepetifolia
+Ludwigia longifolia
+Datura ferox
+Ludwigia peruviana
+Anredera cordifolia
+Zizania latifolia
+Equisetum palustre
+Prosopis juliflora
+Prosopis pallida
+Cecropia peltata
+Nassella tenuissima
+Miconia calvescens
+Reseda
+Mikania micrantha
+Mimosa pigra
+Vachellia farnesiana
+Coprosma repens
+Ageratina riparia
+Pithecoctenium crucigerum
+Genista monspessulana
+Harrisia pomanensis
+Ipomoea indica
+Cenchrus echinatus
+Bryophyllum delagoense
+Pilosella officinarum
+Myagrum perfoliatum
+Biancaea decapetala
+Gomphocarpus fruticosus
+Azadirachta indica
+Celtis australis
+Matthiola longipetala
+Orobanche cernua
+Carduus nutans
+Xanthium occidentale
+Cyperus rotundus
+Ochna serrulata
+Clematis vitalba
+Moraea flaccida
+Asphodelus fistulosus
+Pilosella aurantiaca
+Cryptostegia madagascariensis
+Leucanthemum vulgare
+Sida rhombifolia
+Cortaderia
+Salpichroa origanifolia
+Broussonetia papyrifera
+Parkinsonia aculeata
+Myriophyllum aquaticum
+Parthenium hysterophorus
+Echium plantagineum
+Cylindropuntia leptocaulis
+Physalis longifolia
+Ambrosia psilostachya
+Sonchus arvensis
+Cirsium arvense
+Jatropha curcas
+Opuntia polyacantha
+Ranunculus sceleratus
+Toxicodendron radicans
+Phytolacca americana
+Polygala myrtifolia
+Annona glabra
+Physalis hederifolia
+Praxelis clematidea
+Vachellia nilotica
+Ligustrum lucidum
+Ligustrum sinense
+Opuntia puberula
+Tribulus cistoides
+Proboscidea louisianica
+Pinus radiata
+Senecio jacobaea
+Datura innoxia
+Sesbania punicea
+Striga asiatica
+Opuntia elatior
+Toxicodendron succedaneum
+Opuntia bonariensis
+Opuntia elata
+Malva neglecta
+Sorbus aucuparia
+Cryptostegia grandiflora
+Carthamus lanatus
+Sagittaria platyphylla
+Tamarix ramosissima
+Salvinia molesta
+Cytisus scoparius
+Erica cinerea
+Onopordum acanthium
+Equisetum hyemale
+Prosopis pubescens
+Gymnocoronis spilanthoides
+Nassella trichotoma
+Chromolaena odorata
+Senna obtusifolia
+Asparagus falcatus
+Sida acuta
+Cotoneaster pannosus
+Solanum elaeagnifolium
+Sphagneticola trilobata
+Chondrilla juncea
+Paederia foetida
+Carduus pycnocephalus
+Carduus tenuiflorus
+Striga bilabiata
+Scabiosa columbaria
+Tamarix parviflora
+Prosopis laevigata
+Harrisia martinii
+Stachytarpheta jamaicensis
+Stachytarpheta cayennensis
+Rumex acetosa
+Oxalis pes-caprae
+Spartium junceum
+Erica lusitanica
+Cirsium vulgare
+Piper aduncum
+Amaranthus spinosus
+Calicotome spinosa
+Cenchrus spinifex
+Cenchrus longispinus
+Rumex hypogaeus
+Juncus acutus
+Limnobium spongia
+Centaurea stoebe
+Hypericum tetrapterum
+Hypericum perforatum
+Acanthospermum hispidum
+Centaurea calcitrapa
+Onopordum acaulon
+Solanum sisymbriifolium
+Passiflora foetida
+Dittrichia graveolens
+Chenopodium capitatum
+Opuntia sulphurea
+Casuarina glauca
+Rosa rubiginosa
+Pittosporum undulatum
+Juncus ensifolius
+Onopordum tauricum
+Nassella leucotricha
+Opuntia engelmannii
+Crassocephalum crepidioides
+Allium triquetrum
+Galium tricornutum
+Lilium formosanum
+Opuntia aurantiaca
+Solanum mauritianum
+Elephantopus mollis
+Striga gesnerioides
+Erica arborea
+Ailanthus altissima
+Erigeron sumatrensis
+Solanum viarum
+Amaranthus albus
+Hypericum androsaemum
+Moraea miniata
+Silybum marianum
+Prosopis velutina
+Opuntia tomentosa
+Echium vulgare
+Oenanthe pimpinelloides
+Pontederia crassipes
+Pistia stratiotes
+Neptunia oleracea
+Neptunia plena
+Hydrocleys nymphoides
+Stratiotes aloides
+Salix babylonica
+Spathodea campanulata
+Opuntia robusta
+Acaciella angustissima
+Rubus niveus
+Retama monosperma
+Retama raetam
+Populus alba
+Cytisus multiflorus
+Solanum marginatum
+Opuntia streptacantha
+Solanum chenopodioides
+Searsia lancea
+Chloris truncata
+Geissorhiza aspera
+Ventenata dubia
+Polygonum aviculare
+Rumex sanguineus
+Crotalaria incana
+Tecoma stans
+Limnocharis flava
+Amsinckia calycina
+Cyperus esculentus
+Cascabela thevetia
+Lachenalia reflexa
+Argemone mexicana
