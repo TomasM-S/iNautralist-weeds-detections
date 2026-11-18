@@ -7,11 +7,10 @@ import time
 import tkinter as tk
 from datetime import date
 from tkinter import messagebox, ttk
-
 import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
-
+import subprocess
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--date', default = date.today().isoformat(), help = 'YYYY-MM-DD, default today')
@@ -31,19 +30,8 @@ state = {'status': 'Starting...', 'done': False, 'error': None, 'matches': 0}
 
 def run():
     try:
-        # scientific names on the target list; genus-only entries (e.g. Hordeum) match the whole genus
-        list_names = []
-        with open(os.path.join(bundle_dir, 'weed_list.txt'), encoding = 'utf-8-sig', newline = '') as f:
-            for row in csv.DictReader(f, delimiter = '\t'):
-                entry = (row['Scientific Name'] or '').strip()
-                entry = entry.replace(' and hybrids', '').replace(' species aggregate', '').replace(' species', '')
-                entry = entry.split(' subsp.')[0].split(' var.')[0]
-                if not entry:
-                    continue
-                parts = entry.split('/')
-                genus = parts[0].split()[0]
-                list_names += [parts[0] + ' '] + [(p if ' ' in p else genus + ' ' + p) + ' ' for p in parts[1:]]
-        target_names = tuple(list_names)
+        with open(os.path.join(bundle_dir, 'weed_list.txt'), encoding = 'utf-8') as f:
+            target_names = tuple(line.strip() + ' ' for line in f if line.strip())
 
         # session with retries (honours 429 Retry-After) and a descriptive user agent
         session = requests.Session()
@@ -62,6 +50,12 @@ def run():
         }
         params['observed_on' if args.by == 'observed' else 'created_on'] = args.date
 
+        total_resp = session.get('https://api.inaturalist.org/v1/observations',
+                                 params = dict(params, per_page = 0), timeout = 60)
+        total_resp.raise_for_status()
+        total = total_resp.json()['total_results']
+        state['status'] = '{} observations to check'.format(total)
+
         au_counts = {}  # taxon id -> total iNat observations in Australia
         seen = 0
 
@@ -79,7 +73,7 @@ def run():
 
                 for obs in results:
                     seen += 1
-                    state['status'] = 'Checked {} observations, {} matches so far'.format(seen, state['matches'])
+                    state['status'] = 'Checked {}/{} observations, {} matches'.format(seen, total, state['matches'])
 
                     taxon = obs.get('taxon') or {}  # None when nothing has been identified yet
                     name = (taxon.get('name') or '').replace('×', 'x')
@@ -104,10 +98,10 @@ def run():
                     count = au_counts[taxon['id']]
 
                     if on_list:
-                        writer.writerow([obs['id'], name, count, ''])
+                        writer.writerow([f"www.inaturalist.org/observations/{obs['id']}", name, count, ''])
                         state['matches'] += 1
                     elif count < 100:
-                        writer.writerow([obs['id'], name, count, '(rarely observed)'])
+                        writer.writerow([f"www.inaturalist.org/observations/{obs['id']}", name, count, '(rarely observed)'])
                         state['matches'] += 1
 
                 out.flush()
@@ -150,8 +144,15 @@ def poll():
         messagebox.showerror('Error', 'Something went wrong:\n\n{}'.format(state['error']))
     else:
         messagebox.showinfo('Finished', '{} records saved to:\n{}'.format(state['matches'], out_file))
-    root.destroy()
-
+        try:
+            if sys.platform == 'win32':
+                os.startfile(out_file)
+            elif sys.platform == 'darwin':
+                subprocess.run(['open', out_file])
+            else:
+                subprocess.run(['xdg-open', out_file])
+        except Exception:
+            pass  # the path is already shown in the dialog, so a failed open isn't fatal
 
 threading.Thread(target = run, daemon = True).start()
 poll()
